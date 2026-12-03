@@ -1,38 +1,20 @@
-### Hi there 👋 
-#### My name is Mohammed
+### Hi, I'm Mohammed 👋
 
+**Senior full-stack engineer** · TypeScript, React, React Native, Node.js, PostgreSQL · Alexandria, Egypt
 
-[![Gmail Badge](https://img.shields.io/badge/-ffragalla@gmail.com-3370cc?style=flat&logo=Gmail&logoColor=white&link=mailto:agfoccus@gmail.com)][mail]
-[![NPM Badge](https://img.shields.io/badge/-@fregos-3370cc?style=flat&logo=npm&logoColor=white&link=https://www.npmjs.com/~fregos)][npm]
+[![LinkedIn](https://img.shields.io/badge/-mohammed--faragallah-0A66C2?style=flat&logo=linkedin&logoColor=white)][linkedin]
+[![Email](https://img.shields.io/badge/-ffragalla@gmail.com-3370cc?style=flat&logo=Gmail&logoColor=white)][mail]
 
-https://fregoclient.herokuapp.com
+I've spent 10+ years shipping production systems: ERP, HR, operations and commerce platforms, across web, mobile and backend.
 
-https://fregoadmin.herokuapp.com
+- 🏗️ **Most recently (2023–2026):** built a multi-product TypeScript platform end-to-end: an HR web console and an offline-capable React Native app for iOS and Android used by 300+ employees, a custom authorization engine with its own permission-rule language that compiles to SQL, and a multi-merchant catalog. Grew and led an 18-person team along the way.
+- 🤖 **How I work now:** AI-assisted development with parallel coding agents, and every AI-generated change reviewed and verified before it merges.
+- 🔭 **Currently:** building clinic, law firm and HOA management modules on a reusable delivery platform.
+- 👯 **Looking for:** a hands-on role inside a strong product engineering team.
 
-https://expo.io/@mohammedfaragallah/projects
+Most of my professional work lives in private client and company repositories; I'm happy to walk through any of it.
 
-I'm a Software engineer since 2014, and 10+ years of multi-faceted background in Information technology (Technical support, Networking, Systems administration,...).
-
-Tech-savvy been around computers since I can remember I love solving problems, learning new things, and the company of smart people.
-
-Software engineer specializing in web development. Experienced with all stages of the development cycle for dynamic web projects. Well-versed in numerous Libraries/Frameworks. Strong background in project management and customer relations.
-
-I don't consider myself to be an expert with every topic, but I'm extremely passionate, Obsessed with writing clean performant code and building things people use.
-
-<!--
-**MohammedFaragallah/MohammedFaragallah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** TypeScript · React · React Native / Expo · Next.js · Node.js · NestJS · tRPC · PostgreSQL / Supabase · Kysely · Prisma · Zod · Vitest · Turborepo · Docker · GitHub Actions · Sentry
 
 <p align="center">
   <img
@@ -50,5 +32,3 @@ Here are some ideas to get you started:
 
 [linkedin]: https://www.linkedin.com/in/mohammed-faragallah/
 [mail]: mailto:ffragalla@gmail.com
-[npm]: https://www.npmjs.com/~fregos
-![](https://komarev.com/ghpvc/?username=MohammedFarahallah&style=for-the-badge)
